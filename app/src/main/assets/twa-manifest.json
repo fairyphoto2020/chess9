@@ -1,0 +1,9 @@
+{
+    "name": "CHESS REALM",
+    "short_name": "Chess",
+    "description": "Command the Eternal Board \u00b7 Seven Planes of Mastery",
+    "start_url": "https://chessrealm.app/",
+    "display": "fullscreen",
+    "orientation": "portrait",
+    "scope": "/"
+}
